@@ -39,9 +39,12 @@ export default function PrototypePage() {
       {/* ── Center: phone frame ──────────────────────────────────────────────── */}
       <div className="flex flex-col items-center shrink-0">
         <div
-          className="relative w-[390px] bg-white overflow-hidden"
+          className="relative bg-white overflow-hidden"
           style={{
+            width: '390px',
             height: '844px',
+            maxHeight: '90vh',
+            aspectRatio: '390 / 844',
             borderRadius: '44px',
             boxShadow:
               '0 32px 80px rgba(0,0,0,0.4), 0 0 0 2px rgba(255,255,255,0.15), inset 0 0 0 1px rgba(0,0,0,0.1)',

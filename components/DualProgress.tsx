@@ -65,11 +65,11 @@ export default function DualProgress({
         {/* Driver */}
         <div className="space-y-1.5">
           <div className="flex items-center gap-1.5">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" strokeWidth="2" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F22A70" strokeWidth="2" aria-hidden="true">
               <rect x="1" y="3" width="22" height="13" rx="3" />
               <path d="M1 20l2-4h18l2 4" />
             </svg>
-            <span className="text-[11px] font-semibold text-[#FF6B35]">Driver</span>
+            <span className="text-[11px] font-semibold text-[#F22A70]">Driver</span>
             <span className="text-[11px] text-[#9CA3AF] ml-auto">{driverDistanceLabel}</span>
           </div>
           <div
@@ -81,7 +81,7 @@ export default function DualProgress({
             aria-label={`Driver: ${driverDistanceLabel} remaining`}
           >
             <motion.div
-              className="h-full rounded-full bg-[#FF6B35]"
+              className="h-full rounded-full bg-[#F22A70]"
               initial={{ width: 0 }}
               animate={{ width: `${driverProgress * 100}%` }}
               transition={{ duration: 0.5, ease: 'easeOut' }}

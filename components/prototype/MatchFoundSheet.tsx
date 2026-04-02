@@ -73,7 +73,7 @@ export default function MatchFoundSheet({ onContinue }: MatchFoundSheetProps) {
         </div>
         <div className="text-right">
           <div className="text-[11px] text-[#9CA3AF]">arrives in</div>
-          <div className="text-[16px] font-bold text-[#FF6B35]">{DRIVER_INFO.eta}</div>
+          <div className="text-[16px] font-bold text-[#F22A70]">{DRIVER_INFO.eta}</div>
         </div>
       </motion.div>
 

@@ -29,7 +29,7 @@ export const colors = {
   routeLine: '#0D9E6F',
   walkingDots: '#1A73E8',
   ipMarker: '#0D9E6F',
-  driverDot: '#FF6B35',
+  driverDot: '#F22A70',
   userDot: '#1A73E8',
 };
 
@@ -67,9 +67,9 @@ export const COUNTDOWN_STEPS = ['2 min', '1.5 min', '1 min', '45s', '30s', '20s'
 // Default durations for each user-flow step (all in ms)
 export const DEFAULT_TIMINGS = {
   idleDuration:          2000,
-  routeOptionsDuration:  2000,
+  routeOptionsDuration:  3000,
   searchingDuration:     3000,
-  ipPreviewDuration:     6200,
+  ipPreviewDuration:     3000,
   walkStepInterval:       900,
   arrivedHoldDuration:   3000,
   inRideDuration:        2500,

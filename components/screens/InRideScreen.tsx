@@ -1,5 +1,6 @@
 'use client';
 
+import { motion } from 'framer-motion';
 import DriverCard from '@/components/DriverCard';
 import { TRIP_DATA } from '@/lib/constants';
 
@@ -12,6 +13,7 @@ export default function InRideScreen() {
         className="absolute inset-0 w-full h-full"
         aria-label={`Live map: driving to ${TRIP_DATA.to}`}
         role="img"
+        style={{ transform: 'scaleY(-1)', transformOrigin: 'center' }}
       >
         <rect width="390" height="844" fill="#eae6df" />
         {/* Streets */}
@@ -29,12 +31,35 @@ export default function InRideScreen() {
         <rect x="205" y="360" width="95" height="150" rx="3" fill="#ddd7ce" opacity="0.7" />
         <rect x="90" y="530" width="95" height="140" rx="3" fill="#e2dbd2" opacity="0.65" />
         <rect x="205" y="530" width="95" height="140" rx="3" fill="#ddd7ce" opacity="0.6" />
-        {/* Route */}
-        <path d="M195,120 Q195,300 195,420" stroke="#0D9E6F" strokeWidth="5" fill="none" strokeLinecap="round" />
-        <path d="M195,420 Q195,580 195,700" stroke="#0D9E6F" strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.3" strokeDasharray="12 6" />
-        {/* Driver dot */}
-        <circle cx="195" cy="420" r="14" fill="#FF6B35" />
-        <circle cx="195" cy="420" r="7" fill="white" />
+        {/* Route - full path (dashed, faded background) */}
+        <path d="M195,120 Q195,300 195,700" stroke="#0D9E6F" strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.2" strokeDasharray="12 6" />
+        {/* Route - remaining portion (solid green, tail at driver dot, head at destination) */}
+        <motion.path
+          stroke="#0D9E6F"
+          strokeWidth="5"
+          fill="none"
+          strokeLinecap="round"
+          initial={{ d: "M195,420 Q195,560 195,700" }}
+          animate={{ d: "M195,700 Q195,700 195,700" }}
+          transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+        />
+        {/* Driver dot moving along the route */}
+        <motion.circle
+          cx="195"
+          initial={{ cy: 420 }}
+          animate={{ cy: 700 }}
+          transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+          r="14"
+          fill="#F22A70"
+        />
+        <motion.circle
+          cx="195"
+          initial={{ cy: 420 }}
+          animate={{ cy: 700 }}
+          transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+          r="7"
+          fill="white"
+        />
         {/* Destination */}
         <circle cx="195" cy="700" r="10" fill="#0D9E6F" />
         <circle cx="195" cy="700" r="5" fill="white" />
@@ -60,8 +85,13 @@ export default function InRideScreen() {
           </button>
         </div>
         {/* Progress bar */}
-        <div className="h-1 bg-[#F7F8FA]" role="progressbar" aria-valuenow={42} aria-valuemin={0} aria-valuemax={100} aria-label="Trip progress">
-          <div className="h-full bg-[#0D9E6F] rounded-full" style={{ width: '42%' }} />
+        <div className="h-1 bg-[#F7F8FA]" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-label="Trip progress">
+          <motion.div
+            className="h-full bg-[#0D9E6F] rounded-full"
+            initial={{ width: '42%' }}
+            animate={{ width: '100%' }}
+            transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+          />
         </div>
       </div>
 
