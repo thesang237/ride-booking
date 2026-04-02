@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__9b0e603b-692b-45ed-9f3f-a113189ff3f9__use_figma",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-eslint --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npm install:*)",
+      "Bash(/c/0-Sang/Code/ride-booking/.env.local:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 26832 /F)",
+      "Bash(cmd /c \"taskkill /PID 26832 /F\")",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(powershell -Command 'Stop-Process -Id 26832 -Force')",
+      "Bash(findstr \":3000 \")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
