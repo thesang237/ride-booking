@@ -22,9 +22,9 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
       animate="visible"
       className="absolute inset-0 flex flex-col bg-white pt-14 overflow-y-auto"
     >
-      <div className="flex-1 px-5 py-6 space-y-5">
+      <div className="flex-1 px-5 py-4 space-y-4">
         {/* Success checkmark */}
-        <div className="flex flex-col items-center gap-3 py-4">
+        <div className="flex flex-col items-center gap-2 py-2">
           <motion.div
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -55,7 +55,7 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
         </div>
 
         {/* Trip summary */}
-        <div className="bg-[#F7F8FA] rounded-[16px] p-4 space-y-3">
+        <div className="bg-[#F7F8FA] rounded-[16px] p-3 space-y-2">
           <div className="flex items-center gap-2">
             <div className="w-2 h-2 rounded-full bg-[#1A73E8] flex-shrink-0" aria-hidden="true" />
             <span className="text-[13px] text-[#6B7280] flex-1 truncate">{TRIP_DATA.ip}</span>
@@ -84,7 +84,7 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
         </div>
 
         {/* Star rating */}
-        <div className="space-y-3">
+        <div className="space-y-2">
           <p className="text-[15px] font-medium text-[#1A1D21]">
             How was your ride with {DRIVER_INFO.name.split(' ')[0]}?
           </p>
@@ -120,7 +120,7 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
         </div>
 
         {/* Streak */}
-        <div className="bg-[#E8F7F1] rounded-[16px] p-4">
+        <div className="bg-[#E8F7F1] rounded-[16px] p-3">
           <div className="flex items-center gap-2 mb-2">
             <span aria-hidden="true">🔥</span>
             <span className="text-[15px] font-bold text-[#1A1D21]">3-day commute streak!</span>
@@ -139,7 +139,7 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
         </div>
 
         {/* Actions */}
-        <div className="flex gap-3 pb-4">
+        <div className="flex gap-3">
           <button
             onClick={onDone}
             className="flex-1 py-3.5 rounded-full border-2 border-[#E5E7EB] text-[#1A1D21] font-semibold text-[15px]"
@@ -157,7 +157,7 @@ export default function TripCompleteScreen({ onDone }: TripCompleteScreenProps) 
           onClick={onDone}
           whileTap={{ scale: 0.97 }}
           aria-label="Replay prototype flow from the beginning"
-          className="w-full h-12 rounded-full border border-[#E5E7EB] text-[#6B7280] font-medium text-[14px]"
+          className="w-full h-12 rounded-full border border-[#E5E7EB] text-[#6B7280] font-medium text-[14px] mt-2"
         >
           ↺ Replay flow
         </motion.button>

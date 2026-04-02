@@ -66,10 +66,10 @@ export const COUNTDOWN_STEPS = ['2 min', '1.5 min', '1 min', '45s', '30s', '20s'
 
 // Default durations for each user-flow step (all in ms)
 export const DEFAULT_TIMINGS = {
-  idleDuration:          1500,
+  idleDuration:          2000,
   routeOptionsDuration:  2000,
-  searchingDuration:     2800,
-  ipPreviewDuration:     2200,
+  searchingDuration:     3000,
+  ipPreviewDuration:     6200,
   walkStepInterval:       900,
   arrivedHoldDuration:   3000,
   inRideDuration:        2500,

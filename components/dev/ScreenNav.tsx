@@ -3,7 +3,7 @@
 import type { ScreenId } from '@/lib/types';
 
 const SCREENS: { id: ScreenId;code:string; label: string }[] = [
-  { id: 'prototype',     code: '', label: 'Prototype' },
+  { id: 'prototype',     code: '', label: 'Play Prototype' },
   { id: 'home',          code: 'D', label: '1. Home' },
   { id: 'route',         code: 'E', label: '2. Route' },
   { id: 'ipPreview',     code: 'A', label: '3. IP Preview' },
